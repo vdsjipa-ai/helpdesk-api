@@ -22,8 +22,8 @@ POST {{base}}/solicitantes
 Content-Type: application/json
 
 {
-    "nome": "Ana Souza",
-    "email": "ana.souza@empresa.com",
+    "nome": "Ana Souza3",
+    "email": "ana.souza3@empresa.com",
     "setor": "Financeiro"
 }
 
@@ -37,8 +37,8 @@ PUT {{base}}/solicitantes/1
 Content-Type: application/json
 
 {
-    "nome": "Ana Souza Lima",
-    "email": "ana.souza@empresa.com",
+    "nome": "Ana Souza Lima55555",
+    "email": "ana.souza55555@empresa.com",
     "setor": "Financeiro"
 }
 
@@ -71,7 +71,7 @@ POST {{base}}/chamados
 Content-Type: application/json
 
 {
-    "titulo": "Computador não inicia",
+    "titulo": "Computador não inicia2222222",
     "descricao": "O computador do financeiro não liga.",
     "prioridade": "ALTA",
     "solicitante_id": 2,

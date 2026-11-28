@@ -32,7 +32,7 @@ router.post('/solicitantes', async (req, res) => {
     }
 
     try {
-        const [result] = await db.query(
+        const [result] = await db.query( 
             'INSERT INTO solicitantes (nome, email, setor) VALUES (?, ?, ?)',
             [nome, email, setor]
         );
